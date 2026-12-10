@@ -10,7 +10,7 @@
     "test": "node --experimental-strip-types --test *.test.mjs"
   },
   "dependencies": {
-    "viem": "2.56.0"
+    "viem": "2.58.10"
   },
   "devDependencies": {
     "sharp": "0.35.5"
